@@ -1,9 +1,9 @@
 # Hi 👋🏻, I'm Ricardo
 
 - 🔥 I'm a Senior Front-End Engineer focused on crafting fast, accessible web experiences.
-- 💻 I currently work at **SysMap**, allocated to **Vivo (Telefônica)**, building **Gov Arch**, an in-house platform that replaces a third-party architecture governance tool.
+- 💻 I currently work at **SysMap**, allocated to **Vivo (Telefônica)**, building **Gov Arch**, an in-house architecture governance tool.
 - 🏡 Previously at [MySide](https://myside.com.br), I built **Hero**, an AI-powered assistant used daily by 40+ personal shoppers.
-- 🤖 I turn tickets into specs and use GitHub Copilot and Claude with my own rules and skills to plan, build, test and review code. I also maintain [agent-kit](https://github.com/rcrdk/agent-kit).
+- 🤖 I use Claude, Grok Build and GitHub Copilot throughout development, from technical specs and planning to code, tests and review, guided by my own rules and skills.
 - 💄 At [Meu Rosinha](https://meurosinha.com.br), I led a React + TypeScript modernization and helped grow a product with 1,200+ subscribers.
 - 🤓 At [Sou Digital](http://sou.digital), I shipped 200+ projects: websites, landing pages, e-commerces and web apps.
 - 🎨 I’ve spent 13+ years designing and building bespoke interfaces with attention to performance, DX and UX.
