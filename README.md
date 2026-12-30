@@ -1,7 +1,7 @@
 # Hi 👋🏻, I'm Ricardo
 
 - 🔥 I'm a Senior Front-End Engineer focused on crafting fast, accessible web experiences.
-- 💻 I currently work at **SysMap**, allocated to **Vivo (Telefônica)**, building **Gov Arch**, an in-house architecture governance tool.
+- 💻 I currently work at [SysMap](https://www.sysmap.com.br), allocated to **Vivo (Telefônica)**, building **Gov Arch**, an in-house architecture governance tool.
 - 🏡 Previously at [MySide](https://myside.com.br), I built **Hero**, an AI-powered assistant used daily by 40+ personal shoppers.
 - 🤖 I use Claude, Grok Build and GitHub Copilot throughout development, from technical specs and planning to code, tests and review, guided by my own rules and skills.
 - 💄 At [Meu Rosinha](https://meurosinha.com.br), I led a React + TypeScript modernization and helped grow a product with 1,200+ subscribers.
