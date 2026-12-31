@@ -8,25 +8,10 @@ I currently lead front-end development of **Gov Arch**, an enterprise architectu
 
 ## 💼 Experience
 
-**[SysMap](https://www.sysmap.com.br)** · Senior Front-End Engineer · 2026 – present
-
-- Built the architecture inventory of Gov Arch, where a configurable metamodel defines the types of record and their fields.
-- Each record has an interactive map that shows how it relates to the others in the inventory.
-- Also in the product: diagram editors, access control and change history, in a React and single-spa micro-frontend.
-
-**[MySide](https://myside.com.br)** · Mid-Senior Front-End Engineer · 2025 – 2026
-
-- Owned the front-end architecture of Hero, the internal product that 40+ personal shoppers used every day to help clients buy a home.
-- **Mobile PWA:** built-in AI chat, client service pipeline, tasks and offline support.
-- **Desktop web app:** advanced property search with Google Maps, and interactive presentations for client meetings.
-
-**[Meu Rosinha](https://meurosinha.com.br)** · Front-End Developer · 2021 – 2025
-
-- Led the move to React, Next.js and TypeScript of a platform that helps beauty consultants organize and run their business, with 1,200+ subscribers.
-
-**[Sou Digital](https://sou.digital)** · Front-End / Full-Stack Developer · 2013 – 2024
-
-- Contributed to 200+ projects, from landing pages to e-commerces and web apps.
+- **[SysMap](https://www.sysmap.com.br)** (2026 – present): architecture inventory of Gov Arch, driven by a configurable metamodel, with an interactive map of how each record relates to the others. React and single-spa micro-frontend.
+- **[MySide](https://myside.com.br)** (2025 – 2026): front-end architecture of Hero, used every day by 40+ personal shoppers. A PWA with AI chat and offline support, and a web app with advanced property search.
+- **[Meu Rosinha](https://meurosinha.com.br)** (2021 – 2025): led the move to React, Next.js and TypeScript of a business management platform for beauty consultants, with 1,200+ subscribers.
+- **[Sou Digital](https://sou.digital)** (2013 – 2024): 200+ projects, from landing pages to e-commerces and web apps.
 
 ## 🧭 How I work
 
@@ -50,4 +35,4 @@ I currently lead front-end development of **Gov Arch**, an enterprise architectu
 
 ---
 
-Fueled by coffee and [CSS](https://music.apple.com/artist/css/162252594), the band. By the way, there's also a small game hidden at [rcrdk.dev](https://rcrdk.dev). 👀
+Fueled by coffee ☕ and [CSS](https://music.apple.com/artist/css/162252594), the band 🎸. By the way, there's also a small game hidden at [rcrdk.dev](https://rcrdk.dev) 👾
